@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VORTEX | Step Into the Kinetic Stream</title>
+    <meta name="description" content="Experience the future of high-performance footwear. VORTEX combines aerospace-grade materials with responsive NITRO-GEN cushioning for an unparalleled ride.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Ambient background glows -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-text">VOR<span class="text-accent">TEX</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#showcase" class="nav-link">Showcase</a>
+                <a href="#customizer" class="nav-link">Customizer</a>
+                <a href="#tech" class="nav-link">Technology</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="cart-btn" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="cart-badge">0</span>
+                </button>
+                <a href="#showcase" class="btn btn-secondary nav-cta">Shop Now</a>
+                
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-new">
+                        <span class="badge-dot"></span>
+                        <span class="badge-label">NEW ARRIVAL: ALPHA-1</span>
+                    </div>
+                    <h1 class="hero-title">Step into the <br><span class="gradient-text">Kinetic Stream</span></h1>
+                    <p class="hero-subtitle">VORTEX combines responsive nitrogen-infused foam tech with a zero-gravity weave upper. Engineered for runners who demand absolute kinetic energy return.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#showcase" class="btn btn-primary" id="hero-primary-cta">
+                            <span>Pre-Order Now</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                        <a href="#customizer" class="btn btn-outline" id="hero-secondary-cta">
+                            <span>Customize Colors</span>
+                        </a>
+                    </div>
+
+                    <!-- Micro-specifications -->
+                    <div class="hero-specs">
+                        <div class="spec-item">
+                            <span class="spec-value">240g</span>
+                            <span class="spec-label">Weight (Size 9)</span>
+                        </div>
+                        <div class="spec-divider"></div>
+                        <div class="spec-item">
+                            <span class="spec-value">92%</span>
+                            <span class="spec-label">Energy Return</span>
+                        </div>
+                        <div class="spec-divider"></div>
+                        <div class="spec-item">
+                            <span class="spec-value">6mm</span>
+                            <span class="spec-label">Heel-to-Toe Drop</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="radial-halo"></div>
+                        <img src="assets/vortex-hero.png" alt="Vortex Alpha-1 Sneaker Floating" class="hero-img floating-animation">
+                    </div>
+                    <!-- Tech overlay badges -->
+                    <div class="floating-badge badge-top glass-card">
+                        <div class="badge-icon">⚡</div>
+                        <div>
+                            <h4>NITRO-GEN™</h4>
+                            <p>Supercritical Cushioning</p>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-bottom glass-card">
+                        <div class="badge-icon">🕸️</div>
+                        <div>
+                            <h4>AERO-WEAVE</h4>
+                            <p>Seamless Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter Section -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card glass-card">
+                    <h3 class="stat-num">800+</h3>
+                    <p class="stat-desc">Kilometers Durability Rating</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <h3 class="stat-num">100%</h3>
+                    <p class="stat-desc">Recycled Polyester Weave</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <h3 class="stat-num">4.9★</h3>
+                    <p class="stat-desc">Average Runner Rating</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Showcase / Carousel -->
+        <section id="showcase" class="showcase-section">
+            <div class="section-header">
+                <span class="section-tag">THE LINEUP</span>
+                <h2 class="section-title">Engineered for Every Route</h2>
+                <p class="section-subtitle">Whether crushing track intervals, taking on urban tarmac, or setting records on race day.</p>
+            </div>
+
+            <div class="showcase-grid">
+                <!-- Card 1 -->
+                <div class="product-card glass-card">
+                    <div class="product-badge">BEST SELLER</div>
+                    <div class="product-image-container">
+                        <div class="product-bg-glow glow-cyan"></div>
+                        <img src="assets/vortex-hero.png" alt="Vortex Alpha-1 Neon" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-cat">Road Running</span>
+                            <span class="product-rating">★ 4.9 (124)</span>
+                        </div>
+                        <h3 class="product-title">VORTEX Alpha-1</h3>
+                        <p class="product-description">The flagship experience. Supercritical cushion meets maximum breathability.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$180.00</span>
+                            <button class="btn btn-add-cart btn-icon-only" data-id="alpha-1" data-name="VORTEX Alpha-1" data-price="180.00" aria-label="Add to cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="product-card glass-card">
+                    <div class="product-badge badge-orange">LIGHTWEIGHT</div>
+                    <div class="product-image-container">
+                        <div class="product-bg-glow glow-red"></div>
+                        <img src="assets/vortex-crimson.png" alt="Vortex Crimson Speed" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-cat">Track & Speed</span>
+                            <span class="product-rating">★ 4.8 (89)</span>
+                        </div>
+                        <h3 class="product-title">VORTEX Crimson Speed</h3>
+                        <p class="product-description">Stripped-down race day weapon. Carbon fiber plate inserts for ultra response.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$210.00</span>
+                            <button class="btn btn-add-cart btn-icon-only" data-id="crimson-speed" data-name="VORTEX Crimson Speed" data-price="210.00" aria-label="Add to cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="product-card glass-card">
+                    <div class="product-badge badge-purple">STEALTH</div>
+                    <div class="product-image-container">
+                        <div class="product-bg-glow glow-purple"></div>
+                        <img src="assets/vortex-stealth.png" alt="Vortex Stealth Street" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-cat">Urban & Lifestyle</span>
+                            <span class="product-rating">★ 4.7 (203)</span>
+                        </div>
+                        <h3 class="product-title">VORTEX Stealth Street</h3>
+                        <p class="product-description">All-weather protective finish. Sleek styling transitions smoothly to night.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$165.00</span>
+                            <button class="btn btn-add-cart btn-icon-only" data-id="stealth-street" data-name="VORTEX Stealth Street" data-price="165.00" aria-label="Add to cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Sneaker Customizer -->
+        <section id="customizer" class="customizer-section">
+            <div class="customizer-container glass-card">
+                <div class="customizer-info">
+                    <span class="section-tag">LABS</span>
+                    <h2 class="section-title">Color Studio</h2>
+                    <p class="customizer-desc">Define your own kinetic footprint. Toggle between our signature laboratory colorways or design a style that is exclusively yours.</p>
+                    
+                    <div class="preset-selector">
+                        <h4>SELECT COLORWAY</h4>
+                        <div class="color-options">
+                            <button class="color-dot active" data-color="neon-pulse" style="background: linear-gradient(135deg, #00ff66, #00f0ff);" aria-label="Neon Pulse Scheme"></button>
+                            <button class="color-dot" data-color="solar-flare" style="background: linear-gradient(135deg, #ff4500, #ffaa00);" aria-label="Solar Flare Scheme"></button>
+                            <button class="color-dot" data-color="nebula-glow" style="background: linear-gradient(135deg, #a020f0, #ff1493);" aria-label="Nebula Glow Scheme"></button>
+                            <button class="color-dot" data-color="stealth-mode" style="background: linear-gradient(135deg, #111111, #444444);" aria-label="Stealth Mode Scheme"></button>
+                        </div>
+                    </div>
+
+                    <div class="colorway-details">
+                        <h3 id="colorway-name" class="colorway-title">Neon Pulse</h3>
+                        <p id="colorway-desc" class="colorway-text">High-visibility lime green paired with electric cyan details. Inspired by night runs through Tokyo.</p>
+                    </div>
+
+                    <div class="customizer-actions">
+                        <button class="btn btn-primary" id="custom-buy-btn">
+                            <span>Order Colorway</span>
+                            <span class="price-add-on">+$20</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="customizer-preview">
+                    <div class="customizer-glow-ring"></div>
+                    <!-- Vector SVG Sneaker Graphic for precise and clean dynamic color changing -->
+                    <svg id="sneaker-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="sneaker-vector">
+                        <defs>
+                            <!-- Custom clip path for sleek graphic details -->
+                            <clipPath id="upper-clip">
+                                <path d="M 220 220 C 260 210, 380 200, 520 230 C 530 232, 570 190, 600 240 C 640 270, 660 300, 650 350 C 600 370, 360 360, 240 330 C 180 315, 170 290, 160 270 C 150 250, 180 230, 220 220 Z"/>
+                            </clipPath>
+                            
+                            <!-- Dynamic Gradients linked to CSS variables -->
+                            <linearGradient id="svg-upper-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="var(--c-upper-1, #1d212a)" />
+                                <stop offset="100%" stop-color="var(--c-upper-2, #111317)" />
+                            </linearGradient>
+                            <linearGradient id="svg-sole-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="var(--c-sole-1, #00ff66)" />
+                                <stop offset="100%" stop-color="var(--c-sole-2, #00f0ff)" />
+                            </linearGradient>
+                            <linearGradient id="svg-accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="var(--c-accent-1, #00f0ff)" />
+                                <stop offset="100%" stop-color="var(--c-accent-2, #00ff66)" />
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Main sneaker groups -->
+                        <!-- Sole Shadow -->
+                        <ellipse cx="400" cy="420" rx="270" ry="18" fill="rgba(0,0,0,0.5)" filter="blur(15px)" />
+
+                        <!-- Sneaker Body: Sole -->
+                        <path id="svg-sole" class="svg-part" d="M 130 350 C 150 380, 200 405, 300 400 C 400 395, 520 400, 610 395 C 680 390, 710 375, 720 350 C 700 350, 690 365, 630 370 C 570 375, 500 370, 360 375 C 240 370, 190 355, 140 345 C 135 343, 128 347, 130 350 Z" fill="url(#svg-sole-grad)" />
+
+                        <!-- Cushion Unit Details (Glow lines in Sole) -->
+                        <path id="svg-sole-details" d="M 200 373 C 260 378, 380 378, 480 377 C 540 376, 590 378, 640 373" stroke="rgba(255,255,255,0.4)" stroke-width="4" stroke-dasharray="8 8" fill="none" stroke-linecap="round" />
+
+                        <!-- Sneaker Body: Upper Mesh -->
+                        <path id="svg-upper" class="svg-part" d="M 170 343 C 240 330, 330 325, 480 335 C 550 340, 600 340, 645 352 C 675 320, 680 270, 675 250 C 670 230, 650 200, 610 180 C 570 160, 520 160, 480 180 C 460 190, 430 180, 410 175 C 380 168, 340 175, 300 195 C 260 215, 200 250, 170 290 C 150 310, 155 330, 170 343 Z" fill="url(#svg-upper-grad)" />
+
+                        <!-- Dynamic Accent Overlay / Vortex Stripe -->
+                        <path id="svg-accent" class="svg-part" d="M 320 230 C 370 240, 480 245, 560 310 C 580 325, 595 335, 605 348 C 580 330, 540 315, 480 295 C 380 260, 330 250, 270 250 C 290 242, 305 233, 320 230 Z" fill="url(#svg-accent-grad)" />
+                        
+                        <!-- Mini Accent Decals -->
+                        <circle id="svg-decal-1" cx="620" cy="270" r="10" fill="var(--c-accent-1, #00f0ff)" class="svg-part" />
+                        <circle id="svg-decal-2" cx="600" cy="290" r="6" fill="var(--c-accent-2, #00ff66)" class="svg-part" />
+
+                        <!-- Collar and Sockliner -->
+                        <path id="svg-collar" d="M 480 180 C 500 175, 520 165, 545 160 C 570 155, 600 160, 610 180 C 585 185, 560 182, 530 185 C 500 187, 485 183, 480 180 Z" fill="#2d323f" />
+
+                        <!-- Heel Counter reinforcement -->
+                        <path id="svg-heel" d="M 590 183 C 625 210, 650 240, 648 350 C 630 350, 610 330, 580 280 C 560 245, 565 210, 590 183 Z" fill="rgba(255, 255, 255, 0.05)" />
+
+                        <!-- Laces Area & Tongue -->
+                        <path id="svg-tongue" d="M 390 180 C 380 190, 360 215, 340 240 C 350 242, 370 245, 395 240 C 420 235, 430 200, 420 185 Z" fill="#1c202a" />
+                        <!-- Laces crossing -->
+                        <line x1="370" y1="210" x2="410" y2="230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+                        <line x1="390" y1="195" x2="430" y2="215" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+                        <line x1="350" y1="230" x2="390" y2="250" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+
+                        <!-- Front Toe Guard -->
+                        <path id="svg-toe-guard" d="M 170 343 C 160 330, 155 315, 175 300 C 185 315, 195 330, 205 340 Z" fill="rgba(0, 0, 0, 0.3)" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section / Interactive Features Grid -->
+        <section id="tech" class="tech-section">
+            <div class="section-header">
+                <span class="section-tag">ENGINEERING</span>
+                <h2 class="section-title">Anatomy of Innovation</h2>
+                <p class="section-subtitle">We stripped away traditional heavy layers, rebuilding the runner from the core to achieve optimal energy efficiency.</p>
+            </div>
+
+            <div class="tech-grid">
+                <!-- Tech Card 1 -->
+                <div class="tech-card glass-card">
+                    <div class="tech-num">01</div>
+                    <div class="tech-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wind"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 15.6A2 2 0 1 1 20 18H2"/><path d="M9.8 5.8A2 2 0 1 0 8 9h14"/></svg>
+                    </div>
+                    <h3 class="tech-card-title">AERO-WEAVE Upper</h3>
+                    <p class="tech-card-desc">Constructed from single-thread recycled polyester. Form-fitting support that moves dynamically with your foot, offering maximum ventilation.</p>
+                </div>
+
+                <!-- Tech Card 2 -->
+                <div class="tech-card glass-card">
+                    <div class="tech-num">02</div>
+                    <div class="tech-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    </div>
+                    <h3 class="tech-card-title">NITRO-GEN Cushioning</h3>
+                    <p class="tech-card-desc">Supercritical fluid foaming infuses nitrogen gas into high-grade elastomer. Resulting in a lighter foam that yields 92% rebound return.</p>
+                </div>
+
+                <!-- Tech Card 3 -->
+                <div class="tech-card glass-card">
+                    <div class="tech-num">03</div>
+                    <div class="tech-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3 class="tech-card-title">PROPEL-PLATE Chassis</h3>
+                    <p class="tech-card-desc">An internal curved carbon-composite plate runs the full length of the midsole. Optimizes transitions and rockets you forward.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials/Reviews Slider -->
+        <section id="reviews" class="reviews-section">
+            <div class="section-header">
+                <span class="section-tag">COMMUNITY</span>
+                <h2 class="section-title">Tested by Athletes</h2>
+                <p class="section-subtitle">Real feedback from runners who transitioned to VORTEX footwear for their training blocks.</p>
+            </div>
+
+            <div class="reviews-slider-container">
+                <div class="reviews-wrapper" id="reviews-wrapper">
+                    <!-- Review 1 -->
+                    <div class="review-slide glass-card active">
+                        <div class="review-rating">★★★★★</div>
+                        <p class="review-text">"The energy return is immediately noticeable. I knocked 14 seconds off my 5K pace in my second week training in these. They feel like an extension of your own leg."</p>
+                        <div class="review-user">
+                            <div class="user-avatar">MK</div>
+                            <div>
+                                <h4 class="user-name">Marcus K.</h4>
+                                <p class="user-sub">Marathon Competitor</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-slide glass-card">
+                        <div class="review-rating">★★★★★</div>
+                        <p class="review-text">"Super breathable upper, and the lock-down fit is incredible. Zero heel-slip on wet tarmac. And honestly, they look absolutely gorgeous. Best shoe on the market."</p>
+                        <div class="review-user">
+                            <div class="user-avatar">SL</div>
+                            <div>
+                                <h4 class="user-name">Sarah L.</h4>
+                                <p class="user-sub">Triathlete</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-slide glass-card">
+                        <div class="review-rating">★★★★★</div>
+                        <p class="review-text">"The customizer let me build a custom solar flare colorway and it is breathtaking in person. Performance-wise, the nitrogen cushioning absorbs impacts so well."</p>
+                        <div class="review-user">
+                            <div class="user-avatar">DR</div>
+                            <div>
+                                <h4 class="user-name">David R.</h4>
+                                <p class="user-sub">Daily Commuter Runner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-nav">
+                    <button class="nav-arrow" id="review-prev" aria-label="Previous Review">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <div class="reviews-indicator" id="reviews-indicator">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="nav-arrow" id="review-next" aria-label="Next Review">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="newsletter-container glass-card">
+                <div class="newsletter-glow"></div>
+                <div class="newsletter-content">
+                    <h2>Join the Vortex Club</h2>
+                    <p>Subscribe to receive early notifications on limited product drops, laboratory colorways, and athletic community events.</p>
+                    
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" placeholder="Enter your email address" required aria-label="Email Address" id="newsletter-email">
+                            <button type="submit" class="btn btn-primary">
+                                <span>Subscribe</span>
+                            </button>
+                        </div>
+                        <span class="form-feedback" id="form-feedback"></span>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">VOR<span class="text-accent">TEX</span></span>
+                </a>
+                <p class="brand-desc">Reimagining athletic kinetic potential. Built in collaboration with materials scientists and world-class runners.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9 10 15"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>PRODUCTS</h4>
+                    <ul>
+                        <li><a href="#showcase">Vortex Alpha-1</a></li>
+                        <li><a href="#showcase">Crimson Speed</a></li>
+                        <li><a href="#showcase">Stealth Street</a></li>
+                        <li><a href="#customizer">Custom Colorways</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>TECHNOLOGY</h4>
+                    <ul>
+                        <li><a href="#tech">NITRO-GEN Cushioning</a></li>
+                        <li><a href="#tech">AERO-WEAVE Upper</a></li>
+                        <li><a href="#tech">Carbon Chassis</a></li>
+                        <li><a href="#tech">Eco Recycled Initative</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li><a href="#">About Vortex</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 VORTEX Labs. All rights reserved.</p>
+                <div class="footer-terms">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay / Toast -->
+    <div class="cart-toast" id="cart-toast">
+        <div class="toast-content">
+            <span class="toast-icon">🛒</span>
+            <div class="toast-text">
+                <p class="toast-title">Added to Cart!</p>
+                <p class="toast-desc" id="toast-desc">VORTEX Alpha-1</p>
+            </div>
+        </div>
+        <button class="toast-close" id="toast-close">&times;</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
